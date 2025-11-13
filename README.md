@@ -322,7 +322,7 @@ module.exports = { couch, feedbackDB, dishesDB, testConnection };
 
 **Environment Variables (.env):**
 ```
-COUCH_USER=Rakshitha
+COUCH_USER=88888888
 COUCH_PW=*******
 COUCH_HOST=127.0.0.1
 COUCH_PORT=5984
